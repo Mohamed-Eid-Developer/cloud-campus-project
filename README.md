@@ -49,21 +49,91 @@ University staff will be able to review incoming requests, update their statuses
 The following diagram illustrates the proposed workflow of the university helpdesk service:
 
 ```mermaid
-flowchart TD
-    A([Student]) --> B[Access Helpdesk Service]
-    B --> C[Submit Service Request]
-    C --> D[Select Request Category]
-    D --> E[(Cloud-Based Request Storage)]
-    E --> F[University Staff]
-    F --> G[Review Request]
-    G --> H{Request Valid?}
-    H -->|Yes| I[Process Request]
-    H -->|No| J[Request More Information]
-    J --> A
-    I --> K[Update Request Status]
-    K --> L[Notify Student]
-    L --> M[Student Tracks Request]
-    M --> N([Request Completed])
+flowchart LR
+
+    subgraph USERS["University Users"]
+        direction TB
+
+        S["🎓 Students"]
+        T["👨‍🏫 Teaching Staff"]
+        A["🏢 Administration"]
+
+        S1["Submit Requests"]
+        S2["Track Request Status"]
+
+        T1["Submit Technical Requests"]
+        T2["Request Academic Services"]
+
+        A1["Manage Administrative Requests"]
+        A2["Manage University Services"]
+
+        S --> S1
+        S --> S2
+
+        T --> T1
+        T --> T2
+
+        A --> A1
+        A --> A2
+    end
+
+    subgraph CLOUD["Cloud-Based University Helpdesk"]
+        direction TB
+
+        P["Helpdesk Platform"]
+        C["Request Categorization"]
+        V{"Request Type?"}
+
+        P --> C
+        C --> V
+    end
+
+    subgraph STORAGE["Cloud Infrastructure"]
+        direction TB
+
+        DB[("Cloud Database")]
+        KB["Knowledge Base"]
+        AUTH["User Access Management"]
+    end
+
+    subgraph SUPPORT["Support Departments"]
+        direction TB
+
+        IT["IT Support Team"]
+        ADMIN["Administrative Support Team"]
+
+        TICKET["Ticket Management"]
+        PROBLEM["Problem Resolution"]
+        STATUS["Update Request Status"]
+    end
+
+    S1 --> P
+    T1 --> P
+    T2 --> P
+    A1 --> P
+    A2 --> P
+
+    V -->|Technical| IT
+    V -->|Administrative| ADMIN
+
+    P <--> DB
+    P <--> AUTH
+
+    IT <--> KB
+    ADMIN <--> KB
+
+    IT --> TICKET
+    ADMIN --> TICKET
+
+    TICKET --> PROBLEM
+    PROBLEM --> STATUS
+
+    STATUS --> DB
+    DB --> NOTIFY["Student / Staff Notifications"]
+
+    NOTIFY --> S2
+    NOTIFY --> T
+    NOTIFY --> A
 ```
 
 Workflow Explanation
