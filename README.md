@@ -29,6 +29,14 @@ The proposed service allows users to:
 - Allow university staff to review and manage incoming requests.
 - Track request status and receive updates.
 
+## How It Works
+
+1. Submit: Students submit their administrative or technical requests.
+2. Store: Requests are stored in a centralized cloud-based system.
+3. Process: The responsible university department reviews and handles each request.
+4. Track: Students can follow their request status and receive updates.
+5. Resolve: The request is marked as completed after the issue is resolved.
+
 ## 👥 Target Users
 
 - University Students.
