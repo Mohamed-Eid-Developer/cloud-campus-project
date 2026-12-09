@@ -6,6 +6,10 @@
   A Cloud-Based Service Request Management Concept for Universities
 </p>
 
+<p align="center">
+  <img src="project-banner.png" alt="Cloud-Based University Helpdesk" width="100%">
+</p>
+
 ---
 
 ## 📌 Project Overview
