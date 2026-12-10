@@ -50,16 +50,6 @@ The proposed service allows users to:
 - Improved Communication: Connects students with university departments.
 - Easy Tracking: Allows students to monitor their request status.
 
-## 👥 Team Contributions
-
-The Cloud-Based University Helpdesk project was developed collaboratively by the following team members:
-
-| Team Member | GitHub Username | Contribution |
-|---|---|---|
-| Mohamed Eid Abdul Karim | [Mohamed-Eid-Developer](https://github.com/Mohamed-Eid-Developer) | Project Idea, Problem Statement, Proposed Solution, and System Workflow Diagram. |
-| Abdelrahman Mohamed Elsayed Mahmoud | [01225192735a-lgtm](https://github.com/01225192735a-lgtm) | Target Users, Key Benefits, and Project Documentation. |
-
----
 
 Project: Cloud-Based University Helpdesk
 
