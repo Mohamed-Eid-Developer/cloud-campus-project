@@ -1,6 +1,5 @@
 # 🎓 Cloud-Based University Helpdesk
 
----
 
 <p align="center">
   A Cloud-Based Service Request Management Concept for Universities
@@ -11,8 +10,6 @@
 </p>
 
 ---
-
-# 🎓 Cloud-Based University Helpdesk
 
 ## 📌 Problem Statement
 
@@ -50,7 +47,8 @@ The proposed service allows users to:
 - Improved Communication: Connects students with university departments.
 - Easy Tracking: Allows students to monitor their request status.
 
+---
 
-Project: Cloud-Based University Helpdesk
+## Project: Cloud-Based University Helpdesk
 
-Course: Advanced Information Systems – Cloud Computing Module
+## Course: Advanced Information Systems – Cloud Computing Module
